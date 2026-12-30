@@ -9,8 +9,8 @@ use TSJIPPY;
  * Description:          This plugin makes it possible to display the contents of another page in a page.<br>This can be done by using the frontend contend plugin or by using the 'embed_page' shortcode.<br>Use like this: <code>[embed_page id=SOMEPAGEID]</code>
  * Version:              10.8.4
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/embed-a-page/
  * Tested:               7.2
